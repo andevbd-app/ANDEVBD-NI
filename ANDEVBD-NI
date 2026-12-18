@@ -1,0 +1,14 @@
+
+{
+  "name": "ANDEVBD NI",
+  "enabled": true,
+  "telegram": {
+    "enabled": true,
+    "channel_name": "ANDEVBD",
+    "channel_url": "https://t.me/ANDEVBD",
+    "title": "Join ANDEVBD",
+    "message": "Join our official Telegram channel to stay connected.",
+    "button_text": "JOIN CHANNEL",
+    "later_button": true
+  }
+}
