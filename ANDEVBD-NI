@@ -1,4 +1,3 @@
-
 {
   "name": "ANDEVBD NI",
   "enabled": true,
@@ -6,9 +5,18 @@
     "enabled": true,
     "channel_name": "ANDEVBD",
     "channel_url": "https://t.me/ANDEVBD",
-    "title": "Join ANDEVBD",
-    "message": "Join our official Telegram channel to stay connected.",
-    "button_text": "JOIN CHANNEL",
+    "title": "Join Our Telegram Community",
+    "message": "Get the latest app updates, new releases, announcements and support from ANDEVBD.",
+    "button_text": "Join Telegram Channel",
     "later_button": true
+  },
+  "website": {
+    "enabled": true,
+    "url": "https://YOUR-WEBSITE.COM",
+    "button_text": "Visit Our Website"
+  },
+  "display": {
+    "interval_days": 7,
+    "skip_delay_seconds": 2
   }
 }
