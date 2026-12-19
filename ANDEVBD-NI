@@ -1,22 +1,22 @@
 {
-  "name": "ANDEVBD NI",
   "enabled": true,
-  "telegram": {
-    "enabled": true,
-    "channel_name": "ANDEVBD",
-    "channel_url": "https://t.me/ANDEVBD",
-    "title": "Join Our Telegram Community",
-    "message": "Get the latest app updates, new releases, announcements and support from ANDEVBD.",
-    "button_text": "Join Telegram Channel",
-    "later_button": true
-  },
-  "website": {
-    "enabled": true,
-    "url": "https://andevbd.com/contact",
-    "button_text": "Visit Our Website"
-  },
-  "display": {
-    "interval_days": 7,
-    "skip_delay_seconds": 10
-  }
+  "title": "Join Our Telegram",
+  "message": "Join our Telegram channel for the latest updates and notices.",
+  "telegram_url": "https://t.me/andevbd",
+  "join_button_text": "Join Telegram",
+  "show_later": true,
+  "later_button_text": "Remind Me Later",
+  "force_update": false,
+  "show_after_join": false,
+  "theme": "light",
+  "design": "card",
+  "accent_color": "",
+  "background_color": "",
+  "text_color": "",
+  "app_name": "",
+  "show_app_icon": true,
+  "show_verified": true,
+  "remind_hours": 24,
+  "delay_seconds": 0,
+  "auto_dismiss_seconds": 10
 }
