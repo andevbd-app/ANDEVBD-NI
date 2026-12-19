@@ -17,6 +17,6 @@
   },
   "display": {
     "interval_days": 7,
-    "skip_delay_seconds": 2
+    "skip_delay_seconds": 10
   }
 }
